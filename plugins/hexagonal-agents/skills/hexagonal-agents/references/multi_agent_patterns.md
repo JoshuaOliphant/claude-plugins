@@ -448,7 +448,7 @@ class UIAgent(BaseAgent):
                 "mcp__ui_tools__get_stats",
                 "mcp__ui_tools__message_agent",
             ],
-            permission_mode="acceptEdits",
+            tools=[],  # no built-in Claude Code tools (Read, Bash, ...); allowed_tools only auto-approves
         )
 
         self.client = ClaudeSDKClient(options=options)
@@ -587,7 +587,7 @@ Format recommendations clearly so the UI agent can render them.
                 "mcp__recommender_tools__get_stats",
                 "mcp__recommender_tools__message_agent",
             ],
-            permission_mode="acceptEdits",
+            tools=[],  # no built-in Claude Code tools (Read, Bash, ...); allowed_tools only auto-approves
         )
 
         self.client = ClaudeSDKClient(options=options)
