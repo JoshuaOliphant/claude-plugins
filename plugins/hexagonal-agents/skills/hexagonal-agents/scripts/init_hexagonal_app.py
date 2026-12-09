@@ -385,7 +385,7 @@ def create_agent(project_dir: Path, entity: str, entities: str) -> None:
                     system_prompt=_build_system_prompt(),
                     mcp_servers={{"app_tools": self.tools_server}},
                     allowed_tools=self._allowed_tools,
-                    permission_mode="acceptEdits",
+                    tools=[],  # no built-in Claude Code tools (Read, Bash, ...); allowed_tools only auto-approves
                 )
 
                 self.client = ClaudeSDKClient(options=options)
