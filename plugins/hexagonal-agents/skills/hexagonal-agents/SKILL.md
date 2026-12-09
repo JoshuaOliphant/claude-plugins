@@ -73,6 +73,8 @@ Return format: `{"content": [{"type": "text", "text": json.dumps(data)}]}`. Erro
 
 Tool names in `allowed_tools` must follow: `mcp__{server_key}__{tool_name}`
 
+**Security:** the agent reads text typed by web users. Always pass `tools=[]` so it has no built-in Claude Code tools (Read, Write, Edit, Bash), and never set `permission_mode="acceptEdits"`. `allowed_tools` only skips permission prompts; it does not limit which tools the agent has.
+
 ### Skill File Requirements
 
 The skill file (`app/skills/ui.md`) teaches the agent how to generate UI. Critical requirements:
@@ -176,7 +178,7 @@ class Agent:
             system_prompt=skill_content,
             mcp_servers={"app_tools": self.tools_server},
             allowed_tools=self._allowed_tools,
-            permission_mode="acceptEdits",
+            tools=[],  # no built-in Claude Code tools (Read, Bash, ...); allowed_tools only auto-approves
         )
         self.client = ClaudeSDKClient(options=options)
         await self.client.connect()
