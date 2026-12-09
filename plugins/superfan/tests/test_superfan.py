@@ -294,6 +294,32 @@ def test_blind_superfan_notifies_once_after_threshold(sf_home, notified):
     assert superfan.load_state(sf_home / "orders-api") == {"failures": 0}
 
 
+def test_capped_runs_say_so_and_alert_with_the_budget(sf_home, notified):
+    cfg = make(failure_alert_after=2, max_budget_usd=0.05)
+    capped = fake_claude(
+        json.dumps(
+            {
+                "is_error": True,
+                "subtype": "error_max_budget_usd",
+                "num_turns": 7,
+                "total_cost_usd": 0.0612,
+            }
+        )
+    )
+    assert superfan.run(cfg, NOW, capped) == 1
+    digest = (sf_home / "orders-api" / "digest" / "2026-10-13.md").read_text()
+    assert "capped: hit max_budget_usd after 7 turns ($0.061 spent)" in digest
+    assert "None" not in digest
+    superfan.run(cfg, NOW, capped)
+    assert len(notified) == 1
+    assert "budget" in notified[0][0] and "$0.05 max_budget_usd" in notified[0][1]
+
+
+def test_other_errors_name_their_subtype():
+    with pytest.raises(superfan.RunFailed, match="error_during_execution"):
+        superfan.parse_report(json.dumps({"is_error": True, "subtype": "error_during_execution"}))
+
+
 def test_run_survives_timeout(sf_home, notified):
     def slow(argv, **kwargs):
         raise subprocess.TimeoutExpired(argv, 1)
