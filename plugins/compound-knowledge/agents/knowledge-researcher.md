@@ -57,7 +57,7 @@ Return your findings in this structure:
 
 ## Cross-Project Results
 
-[Only present if Step 8 was triggered and found results]
+[Only present if cross-project search ran and found results]
 
 ### 1. [Solution Title]
 - **File**: `{other_kb_path}/{category}/{filename}.md`

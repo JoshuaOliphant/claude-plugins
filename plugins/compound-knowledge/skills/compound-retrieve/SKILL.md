@@ -3,7 +3,7 @@ name: compound-retrieve
 description: >
   MUST check before starting any debugging session, investigating unfamiliar code, or planning a
   feature that might have been attempted before. Searches past solutions in every configured read path to
-  prevent repeated mistakes. Designed to be fast (<30s). Trigger proactively: before ANY bug
+  prevent repeated mistakes. Trigger proactively: before ANY bug
   investigation, before implementing patterns that feel like they should already exist, or when the
   user says "this looks familiar", "have we seen this", "check knowledge". Not for capturing — use
   compound-capture for that.
@@ -28,7 +28,7 @@ It prints JSON. Search **every** directory in `read_paths` (the solutions direct
 first entry, `{write_path}`); use `vault_root` (if set) for semantic search. Never read the config
 file yourself. Skip any `read_paths` entry that does not exist.
 
-Anything under an `_archive/` directory is out of every search here, grep and semantic alike: `compound-graduate`'s garden face moved it there because it no longer applies. Drop such hits before scoring.
+Anything under an `_archive/` directory is out of every search here, grep and semantic alike: `compound-graduate`'s garden face moved it there because it no longer applies. Drop such hits before ranking.
 
 If the resolver exits 1, the solutions directory (`write_path`) does not exist: say so, pass on
 the fix it printed to stderr, then search the remaining entries. Any other failure prints no JSON:
@@ -51,7 +51,9 @@ Grep(pattern="tags:.*{keyword}", path="{read_path}", output_mode="files_with_mat
 Grep(pattern="symptoms:.*{error}", path="{read_path}", output_mode="files_with_matches")
 ```
 
-Read the cross-project registry at `~/.claude/compound-knowledge-registry.md` to discover other knowledge bases. When local results are thin (<3 hits), search across registered KBs too, skipping any that is already in `read_paths`.
+Read the cross-project registry at `~/.claude/compound-knowledge-registry.md` to discover other knowledge bases. When local results are thin (<3 hits), search across registered KBs too (at most 5), skipping any that is already in `read_paths`.
+
+If grep returns more than about 25 files, tighten the patterns or narrow to a subdirectory. If it returns fewer than 3, broaden: drop the category, grep the full file bodies, and try alternative keywords.
 
 When the task is a design, architecture or process question, also grep `statement:` in `{read_path}/principles/`.
 
