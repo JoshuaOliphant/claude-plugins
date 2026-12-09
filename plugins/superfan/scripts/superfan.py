@@ -379,7 +379,7 @@ def _record_failure(cfg: Config, d: Path, now: datetime, exc: Exception) -> int:
     print(f"{cfg.component}: run failed: {exc}", file=sys.stderr)
     if state["failures"] == cfg.failure_alert_after:
         if isinstance(exc, RunCapped):
-            title = f"superfan {cfg.component} keeps hitting its budget"
+            title = f"superfan {cfg.component} is blind: last pass ran out of budget"
             body = (
                 f"{state['failures']} runs failed in a row; the last ran out of its"
                 f" ${cfg.max_budget_usd:.2f} max_budget_usd. Raise it in the config."
