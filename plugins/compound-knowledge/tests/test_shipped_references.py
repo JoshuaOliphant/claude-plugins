@@ -63,12 +63,20 @@ def test_only_setup_names_the_config_file(doc):
     [
         "skills/compound-capture/SKILL.md",
         "skills/compound-retrieve/SKILL.md",
-        "agents/knowledge-researcher.md",
         "commands/setup.md",
     ],
 )
 def test_path_readers_delegate_to_the_resolver(doc):
     assert "scripts/resolve_paths.py" in (PLUGIN_ROOT / doc).read_text(encoding="utf-8")
+
+
+def test_researcher_searches_through_compound_retrieve():
+    """The agent keeps no copy of the search procedure; it loads the skill, which owns it."""
+    text = (PLUGIN_ROOT / "agents" / "knowledge-researcher.md").read_text(encoding="utf-8")
+    front_matter = text.split("---")[1]
+    assert "Skill" in front_matter
+    assert "compound-knowledge:compound-retrieve" in text
+    assert "Score each candidate" not in text
 
 
 def test_setup_writes_write_path_not_the_alias():

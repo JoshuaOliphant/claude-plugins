@@ -43,7 +43,7 @@ When starting debugging or planning, the skill automatically searches for releva
 - "Check if we've seen this before"
 - "Search for solutions related to [topic]"
 
-If local results are thin (<3 hits), the researcher automatically searches other registered knowledge bases via the registry.
+If local results are thin (<3 hits), the search also covers other registered knowledge bases via the registry.
 
 ## Configuration
 
@@ -87,7 +87,7 @@ A central file at `~/.claude/compound-knowledge-registry.md` tracks every knowle
 
 ### When cross-project search triggers
 
-The knowledge-researcher agent searches the primary knowledge base first. If it finds **fewer than 3 results**, it reads the registry and searches other registered knowledge bases. Cross-project results receive a -1 score penalty so local results are always preferred when available.
+`compound-retrieve` (and the `knowledge-researcher` agent, which follows it) searches the primary knowledge base first. If it finds **fewer than 3 results**, it reads the registry and searches other registered knowledge bases. Local results rank ahead of cross-project ones, which are labeled with their source.
 
 ### Registration is automatic
 
@@ -130,16 +130,16 @@ Problem solved → Gather context → Check for duplicates → Validate YAML →
 ### Retrieval flow
 
 ```
-New task → Read registry → Extract keywords → Parallel grep → Score candidates → Cross-project search → Return top matches
+New task → Read registry → Extract keywords → Parallel grep → Rank candidates → Cross-project search → Return top matches
 ```
 
 1. **Resolve** paths with `scripts/resolve_paths.py`; search every `read_paths` entry
-2. **Search** directly, or via the `knowledge-researcher` agent (haiku) when a caller dispatches it
+2. **Search** directly with the `compound-retrieve` skill, or via the `knowledge-researcher` agent (haiku), which loads the same skill, when a caller dispatches it
 3. **Read registry** to identify all knowledge bases on the machine
 4. **Grep** frontmatter fields in parallel (project, component, symptoms, tags)
 5. **Read** `critical-patterns.md` (always)
-6. **Score** candidates by relevance (project +3, component +2, symptom +2, tags +1 each)
-7. **Cross-project search** — if <3 primary hits, search other registered knowledge bases (with -1 score penalty)
+6. **Rank** candidates by how directly they bear on the task, preferring the same project and component
+7. **Cross-project search** — if <3 primary hits, search other registered knowledge bases
 8. **Return** top 2-5 solutions with key insights, labeled by source KB
 
 ## Skills
