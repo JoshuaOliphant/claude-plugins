@@ -40,7 +40,7 @@ options = ClaudeAgentOptions(
     system_prompt="Your skill file content here",
     mcp_servers={"server_name": mcp_server},
     allowed_tools=["mcp__server_name__tool_name"],
-    permission_mode="acceptEdits",
+    tools=[],  # no built-in Claude Code tools (Read, Bash, ...); allowed_tools only auto-approves
 )
 
 client = ClaudeSDKClient(options=options)
@@ -72,8 +72,9 @@ To actually benefit:
 |-----------|------|-------------|
 | `system_prompt` | `str` | The skill file content (UI vocabulary, tool docs) |
 | `mcp_servers` | `dict[str, MCPServer]` | MCP servers keyed by name |
-| `allowed_tools` | `list[str]` | Tool names the agent can call |
-| `permission_mode` | `str` | `"acceptEdits"` auto-approves tool calls |
+| `tools` | `list[str]` | Built-in Claude Code tools the agent gets. Pass `[]`: a web-facing agent must not have Read, Write, Edit or Bash |
+| `allowed_tools` | `list[str]` | Tools that run without a permission prompt. It does **not** restrict what the agent can see or call; `tools` does that |
+| `permission_mode` | `str` | Leave unset. `"acceptEdits"` auto-approves file edits, which hands built-in file writes to whoever types into the UI |
 | `model` | `str` | Model ID, e.g. `claude-sonnet-5-5`; `None` (the default) uses the CLI's default model |
 
 **Methods:**

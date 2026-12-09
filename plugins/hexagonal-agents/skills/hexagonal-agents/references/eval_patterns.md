@@ -169,6 +169,7 @@ async def _converse(
         system_prompt=_build_system_prompt(),
         mcp_servers={SERVER: create_tools_server()},
         allowed_tools=[f"mcp__{SERVER}"],  # server-level rule: every tool on app_tools
+        tools=[],  # no built-in Claude Code tools, same as app/agent.py
     )
 
     html_parts: list[str] = []
