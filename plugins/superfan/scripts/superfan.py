@@ -94,6 +94,10 @@ class RunFailed(Exception):
     """The headless run produced nothing usable; the superfan is blind this pass."""
 
 
+class RunCapped(RunFailed):
+    """The pass hit --max-budget-usd before it could report."""
+
+
 @dataclass
 class Config:
     component: str
@@ -299,7 +303,12 @@ def parse_report(stdout: str) -> tuple[dict, dict]:
     except json.JSONDecodeError as exc:
         raise RunFailed(f"output is not JSON: {exc}") from exc
     if envelope.get("is_error"):
-        raise RunFailed(f"claude reported an error: {envelope.get('result')!r}")
+        subtype = envelope.get("subtype") or "error"
+        if subtype == "error_max_budget_usd":
+            cost = envelope.get("total_cost_usd") or 0.0
+            turns = envelope.get("num_turns")
+            raise RunCapped(f"capped: hit max_budget_usd after {turns} turns (${cost:.3f} spent)")
+        raise RunFailed(f"claude reported {subtype}: {envelope.get('result')!r}")
     report = envelope.get("structured_output")
     if report is None:
         try:
@@ -369,12 +378,16 @@ def _record_failure(cfg: Config, d: Path, now: datetime, exc: Exception) -> int:
     append_digest(d, now, f"- {now:%H:%M} FAILED: {exc}")
     print(f"{cfg.component}: run failed: {exc}", file=sys.stderr)
     if state["failures"] == cfg.failure_alert_after:
-        notify(
-            cfg,
-            f"superfan {cfg.component} is blind",
-            f"{state['failures']} runs failed in a row. Last: {str(exc)[:120]}",
-            None,
-        )
+        if isinstance(exc, RunCapped):
+            title = f"superfan {cfg.component} is blind: last pass ran out of budget"
+            body = (
+                f"{state['failures']} runs failed in a row; the last ran out of its"
+                f" ${cfg.max_budget_usd:.2f} max_budget_usd. Raise it in the config."
+            )
+        else:
+            title = f"superfan {cfg.component} is blind"
+            body = f"{state['failures']} runs failed in a row. Last: {str(exc)[:120]}"
+        notify(cfg, title, body, None)
     return 1
 
 
