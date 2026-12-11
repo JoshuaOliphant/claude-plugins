@@ -2,6 +2,19 @@
 
 All notable changes to the compound-knowledge plugin. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions are `plugin.json` versions.
 
+## [0.11.0] - 2026-12-09
+
+### Changed
+
+- The search procedure lives in one place, `compound-retrieve`. The `knowledge-researcher` agent now loads that skill and keeps only its report format; the two copies had drifted (top 3-5 vs 2-5, principles step missing from the skill).
+- Candidates are ranked by how directly they bear on the task, preferring the same project and component, instead of a point score (+3 project, +2 component, ...).
+- `compound-retrieve` opens with one line of purpose instead of an identity block, and reads `critical-patterns.md` without the MUST.
+
+### Removed
+
+- The "With other skills" section, which named skills that no longer exist (tdd-workflow, verification-stack, beads-workflow, superpowers:systematic-debugging).
+- Unmeasured "<30s" targets from the skill body and the agent.
+
 ## [0.10.3] - 2026-11-12
 
 ### Added

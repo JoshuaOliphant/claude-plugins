@@ -73,7 +73,7 @@ Write the starter file at `{write_path}/critical-patterns.md`:
 ```markdown
 # Critical Patterns
 
-High-severity patterns that should be considered for every task. The knowledge-researcher agent reads this file on every search.
+High-severity patterns that should be considered for every task. `compound-retrieve` reads this file on every search.
 
 Add entries here when you encounter patterns with `severity: critical` or `severity: high` that apply broadly across projects.
 
