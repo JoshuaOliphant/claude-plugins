@@ -1,4 +1,4 @@
-**The work, as a verb:** Getting the hiring manager at this data-tooling startup to see me as the Staff Developer Productivity engineer they need, and to invite me to interview.
+**The work, as a verb:** Getting the hiring manager at this developer-tools startup to see me as the Staff Platform engineer they need, and to invite me to interview.
 
 **Principles that change it most:**
 - Goal beyond the goal: judges every line by whether it helps earn an interview for this role, not by whether it was in the usual resume.
@@ -6,12 +6,12 @@
 - Team of perspectives: runs the screens the real readers run (a recruiter's six-second skim, the hiring manager's requirement match, a staff interviewer's probe of each claim) instead of the model approving its own draft.
 
 **Original ask:**
-> Tailor my resume for a Staff Developer Productivity role at a data-tooling startup. Use my usual resume and keep it to one page.
+> Tailor my resume for a Staff Platform Engineer role at a developer-tools startup. Use my usual resume and keep it to one page.
 
 **Better ask:**
 > Start from my usual resume, then go beneath it to the raw material: the full job posting, whatever the company has published about its engineering (blog, docs, open-source repos, the product itself), and my fuller work history (older resume versions, performance reviews, design docs, project write-ups or PRs I can share). Use nothing about me that isn't in those sources.
 >
-> The resume exists to get me an interview for this role. From the posting and the company's material, list what this team would need a Staff Developer Productivity engineer to do in the first year: the build, CI, test and developer tooling problems a data-tooling startup at their stage is likely to have, and what "staff" means there (influence across teams, setting technical direction, making other engineers faster). [Goal beyond the goal]
+> The resume exists to get me an interview for this role. From the posting and the company's material, list what this team would need a Staff Platform engineer to do in the first year: the build, CI, test and developer tooling problems a developer-tools startup at their stage is likely to have, and what "staff" means there (influence across teams, setting technical direction, making other engineers faster). [Goal beyond the goal]
 >
 > Treat the usual resume's framing as a hypothesis and test it. For each must-have and strong nice-to-have in that list, find the strongest evidence in my history, with my part, the scope and a number wherever the source has one (build or CI time, adoption across teams, incidents avoided, hours saved). Mark each requirement strong, weak or missing, and name the current bullets that don't serve this role and should go to make room. Don't invent or round up a metric; where a number isn't in the source, flag the bullet for me to fill in. [Test assumptions against raw data]
 >

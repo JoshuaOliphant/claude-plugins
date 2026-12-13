@@ -51,7 +51,7 @@ discuss the result. Fits poorly for purely creative work.
     does, such as how a short seller researches a position. One borrowed practice is enough. Never
     ask it to write like one.
 
-## Mindset: what makes the other twelve work
+## Mindset: what makes the rest work
 
 These shape how the rewrite frames its target. They are never a section of the output.
 

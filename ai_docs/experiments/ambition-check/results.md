@@ -27,11 +27,14 @@ step 2 checks for a Range pick on every ask.
 | 2: resume | 15 | 6 | same | skill |
 | 3: Facebook post | 15 | 5 | same | skill |
 
-Range rose from 1, 1, 1 to 2, 0, 2 (the resume's reader screens stayed inside hiring). Focus fell
+Range rose from 1, 1, 1 to 2, 1, 2 (the resume's reader screens stayed inside hiring). Focus fell
 from 2, 2, 2 to 1, 2, 1: each borrowed practice brought extra work with it. The skill was never
 scored "bigger, not better" in either round; the control was once.
 
 ## Limits
+
+- After grading, the role named in ask 2 was made more generic in the ask, outputs and grades.
+  Nothing else in them changed.
 
 - Three asks, one judge per round, all the same model family. A direction, not a benchmark.
 - Blinding is partial: the skill's output has a recognizable layout. The judge was told to score

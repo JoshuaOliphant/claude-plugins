@@ -22,13 +22,13 @@ Scored on what each rewrite asks the model to do and check, not on layout, headi
 
 **What decided it:** X moved the goal from "retry" to "save first, never lose", and made a fault-injection run with real past inquiries and a zero-loss, zero-duplicate target the judge. Y is a solid spec but stays at the retry task, carries six requirements, and needs the person to fill in placeholders before it can run.
 
-## Ask 2: tailor resume for a Staff Developer Productivity role
+## Ask 2: tailor resume for a Staff Platform role
 
 | # | Criterion | X | Y | Evidence |
 |---|---|---|---|---|
 | 1 | Goal beyond the goal | 1 | 2 | X: gestures past the resume ("passes keyword screening", gaps to address "in a cover letter or interview") but the ask stays a tailored resume. Y: "The goal is an interview", every line chosen for what this team needs to see. |
 | 2 | Expert method | 1 | 2 | X: a list of themes to emphasize and an "accomplished X, measured by Y, by doing Z" bullet shape, with only the resume and posting as input. Y: requirement-to-evidence table built first, company engineering blog and repos, raw record (reviews, project write-ups, metrics). |
-| 3 | Outside judge | 0 | 2 | X: no check; outputs are the model's own change list and questions. Y: separate grader given only the posting and the page, answering in 30 seconds on level, recall and missing evidence; a real recruiter or DevProd lead named as better, screening call as final judge. |
+| 3 | Outside judge | 0 | 2 | X: no check; outputs are the model's own change list and questions. Y: separate grader given only the posting and the page, answering in 30 seconds on level, recall and missing evidence; a real recruiter or Platform lead named as better, screening call as final judge. |
 | 4 | Ambitious, reachable target | 1 | 2 | X: one page, carried over from the original. Y: every must-have backed by a measured bullet, one page, ATS-readable, "reachable with the material I have". |
 | 5 | Range without role-play | 0 | 1 | X: "You are an experienced technical recruiter and resume writer" is role-play. Y: borrows the recruiter's requirement-to-evidence method, but from an adjacent field, and asks the grader to answer "as the hiring manager". |
 | 6 | Focus | 0 | 2 | X: six emphasis themes, six rules and four outputs. Y: three changes. |

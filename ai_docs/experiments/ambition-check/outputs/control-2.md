@@ -1,8 +1,8 @@
-# Tailor my resume for a Staff Developer Productivity role
+# Tailor my resume for a Staff Platform role
 
 ## Role
 
-You are an experienced technical recruiter and resume writer who specializes in senior and staff-level engineering roles, particularly platform, infrastructure, and developer productivity positions at startups.
+You are an experienced technical recruiter and resume writer who specializes in senior and staff-level engineering roles, particularly platform, infrastructure, and platform engineering positions at startups.
 
 ## Inputs
 
@@ -18,22 +18,22 @@ You are an experienced technical recruiter and resume writer who specializes in 
 [paste the full job posting here]
 ```
 
-**About the company (optional):** [company name, what their data tooling product does, stage/size, anything you know about their engineering culture]
+**About the company (optional):** [company name, what their developer tools product does, stage/size, anything you know about their engineering culture]
 
 ## Task
 
-Rewrite my resume so it is tailored to a **Staff Developer Productivity** role at a **data-tooling startup**, and it fits on **one page**.
+Rewrite my resume so it is tailored to a **Staff Platform** role at a **developer-tools startup**, and it fits on **one page**.
 
 ### What to emphasize
 
-A staff developer productivity hiring manager will be looking for evidence of:
+A staff platform engineering hiring manager will be looking for evidence of:
 
 - Measurable improvements to engineering velocity: build and CI times, deploy frequency, lead time, flaky test reduction, onboarding time
 - Internal tooling, platforms, and paved paths that other engineers adopted
 - Scope beyond one team: cross-team influence, setting technical direction, driving adoption without authority
 - Mentorship and raising the bar for other engineers
 - Comfort in a startup setting: ownership, pragmatism, shipping with limited resources
-- Relevant familiarity with data systems or data tooling, if my background has any
+- Relevant familiarity with data systems or developer tools, if my background has any
 
 Pull forward the experience from my resume that best matches these themes and the job description. De-emphasize or cut what doesn't support this role.
 

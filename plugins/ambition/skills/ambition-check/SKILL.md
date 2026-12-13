@@ -1,6 +1,6 @@
 ---
 name: ambition-check
-description: Rewrites an ask, plan or prompt into its more ambitious version using Felix Rieseberg's four kinds of ambition (Altitude, Depth, Range, and the mindset behind them), picking only the one to three principles that change it most, then says what to measure and who judges the result besides the model. Use when the user says "ambition check", "make this more ambitious", "am I aiming high enough", "what's the goal beyond the goal", "level up this ask", or asks how to get more out of a request to a model. Works on any kind of ask: code, job applications, business growth, reviews, writing. Hands back the rewritten ask; does not start the work.
+description: Rewrites an ask, plan or prompt into its more ambitious version using Felix Rieseberg's kinds of ambition (Altitude, Depth, Range) and the mindset behind them, picking only the one to three principles that change it most, then says what to measure and who judges the result besides the model. Use when the user says "ambition check", "make this more ambitious", "am I aiming high enough", "what's the goal beyond the goal", "level up this ask", or asks how to get more out of a request to a model. Works on any kind of ask: code, job applications, business growth, reviews, writing. Hands back the rewritten ask; does not start the work.
 ---
 
 # Ambition check
@@ -97,8 +97,9 @@ Keep it to the template. No preamble, no tour of the other principles.
 
 - Called by the person on their own ask: show the output and stop. They choose whether to run the
   better ask.
-- Offered by `compost:spec` on an architectural request: the person's answer decides whether the
-  better ask replaces the request in the spec's refined prompt, as bullets under the original.
+- Offered by `compost:spec` on an architectural request: pick from Altitude and Range only, since
+  spec has already run deeper-ask. The person's answer decides whether the better ask joins the
+  spec's refined prompt as bullets under the original, which stays word for word.
 
 ## Next moves
 

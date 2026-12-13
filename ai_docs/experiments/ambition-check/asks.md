@@ -8,7 +8,7 @@ this repository is public.
 emails when the email provider has a blip."
 
 ## Ask 2: job application
-"Tailor my resume for a Staff Developer Productivity role at a data-tooling startup. Use my usual
+"Tailor my resume for a Staff Platform Engineer role at a developer-tools startup. Use my usual
 resume and keep it to one page."
 
 ## Ask 3: business growth
