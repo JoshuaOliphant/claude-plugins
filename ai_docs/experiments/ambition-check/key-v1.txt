@@ -1,0 +1,1 @@
+ask1 X=treatment Y=control; ask2 X=control Y=treatment; ask3 X=treatment Y=control
