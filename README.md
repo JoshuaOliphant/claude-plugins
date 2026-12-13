@@ -15,7 +15,7 @@ workflows.
 
 ## Available Plugins
 
-Eight plugins, grouped by focus. Current versions live in
+Nine plugins, grouped by focus. Current versions live in
 [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) and each plugin's
 `plugin.json` (the source of truth) — they are intentionally not duplicated here so this
 list can't drift.
@@ -58,6 +58,14 @@ Turn a Claude project or a folder into a learning harness for one subject, adapt
 plan a minimal path, and teach one checked reasoning step at a time; Practice sessions train
 retrieval with a hint ladder; Field sessions grade an artifact you produce against a rubric
 committed before you start. See [plugins/learn-harness](plugins/learn-harness/README.md).
+
+#### ambition
+
+Rewrite an ask so it aims higher and goes deeper before any work starts. Say "ambition check" on
+an ask or a plan: `ambition-check` restates the work as a verb, picks the one to three principles
+from Felix Rieseberg's "How to be more ambitious" that change it most, writes the better ask ready
+to run, and names what to measure and who judges besides the model. See
+[plugins/ambition](plugins/ambition/README.md).
 
 ### Software development
 

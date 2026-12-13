@@ -13,6 +13,7 @@ own vocabulary; the marketplace itself (catalog, versions, shared artifacts, CI)
 | observability-harness | `plugins/observability-harness/CONTEXT.md` | local OTLP telemetry: traces, metrics, logs |
 | understand | `plugins/understand/CONTEXT.md` | explain-back sessions and graded recall |
 | learn-harness | `plugins/learn-harness/CONTEXT.md` | Lesson, Practice and Field sessions; the graph, ledger and frontier |
+| ambition | `plugins/ambition/CONTEXT.md` | asks, better asks, principles, and who judges the result |
 | superfan | `plugins/superfan/CONTEXT.md` | scheduled per-component watchers, findings, and verdicts |
 
 A glossary listed here but missing on disk has no settled terms yet; `compost:spec` creates it
@@ -29,3 +30,6 @@ when the first one settles.
   understand share `config_loader.py`. The canonical copies live in `scripts/shared/`.
 - understand and learn-harness both teach: explain-back grades one explanation of one source;
   learn-harness runs a subject across many sessions with a persistent graph and ledger.
+- ambition and compost: `ambition-check` calls `compost:deeper-ask` for Depth when compost is
+  installed, and `compost:spec` offers an ambition check for architectural requests. Neither needs
+  the other.
