@@ -45,10 +45,11 @@ discuss the result. Fits poorly for purely creative work.
 
 12. **Nouns into verbs.** Sign: the ask is named by its artifact. Move: describe what the work
     accomplishes as verbs; the verbs point at the fields that know how to do it.
-13. **Team of perspectives.** Sign: the result has to survive scrutiny or persuade. Move: name the
-    fields a strong team would bring (analyst, editor, red team, forensic accountant) and ask the
-    model to do what each does, such as how a short seller researches a position. Never ask it to
-    write like one.
+13. **Team of perspectives.** Sign: the result has to survive scrutiny or persuade, or another
+    field has a practice that fits (an accountant's reconciliation, a copywriter's hook testing).
+    Move: name the one to three fields a strong team would bring and ask the model to do what each
+    does, such as how a short seller researches a position. One borrowed practice is enough. Never
+    ask it to write like one.
 
 ## Mindset: what makes the other twelve work
 

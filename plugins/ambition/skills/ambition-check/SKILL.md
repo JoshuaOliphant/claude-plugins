@@ -21,11 +21,18 @@ Speed, the fourth kind in the post, is left out: doing the same work faster need
 
 2. **Pick one to three principles** from [principles](references/principles.md), the ones that
    would change the outcome most for this ask. Never more than three: a list of every principle is
-   a lecture, not a better ask. For each, one line on what it changes here. Prefer, in this order:
+   a lecture, not a better ask. For each, one line on what it changes here. Signs to look for:
    - Altitude when the ask names a format or a single step and a bigger outcome sits behind it.
    - Depth when the ask is already aimed right but would be done with shallow tools or digested
      inputs.
-   - Range when the work is stuck inside one field's habits.
+   - Range when another field has a method that would change how the work is done. Check for
+     this on every ask before settling: a pick from another field usually changes more than a
+     third pick from the same kind.
+
+   Ambitious targets (7), Outside judge (10), Deeper, not bigger (11) and Nouns into verbs (12)
+   shape every rewrite through steps 1, 4 and 5, so don't spend a pick on them unless a missing
+   target, self-grading or a bloated scope is the ask's main flaw. The
+   Mindset principles are never picks; they shape how the target is framed.
    When the ask is already ambitious, say so and pick none.
 
 3. **Apply the defaults** in [defaults](references/defaults.md) that fit this ask. They count toward
@@ -33,11 +40,12 @@ Speed, the fourth kind in the post, is left out: doing the same work faster need
 
 4. **Write the better ask,** ready to paste and run. Keep the original word for word above it. The
    rewrite:
-   - names the principles it uses, in brackets after the sentence each one shaped;
+   - names the principles it uses, in brackets at the end of the paragraph each one shaped;
    - stays about the same person's real goal. Altitude may move the goal up a level; nothing may
      add features or deliverables that don't serve that goal (deeper, not bigger);
    - sets a specific hard target, framed as reachable ("this is solvable, keep going"), not "do
-     your best";
+     your best". With no known baseline, make the target relative to one the work measures first
+     ("count last month's inquiries, then aim for twice that");
    - asks for what practitioners of another field do, never for writing in their voice.
 
 5. **Say what to measure and who judges.** One or two measures that show the outcome, and a judge
@@ -45,13 +53,15 @@ Speed, the fourth kind in the post, is left out: doing the same work faster need
    customer, a separate grader that never saw the drafting. Where no outside judge exists, say so.
 
 6. **Mark the person's decisions.** Any step in the better ask that spends money, sends or
-   publishes something, or can't be undone is listed last as a one-time decision for the person.
+   publishes something, changes production (a deploy, a migration), or can't be undone is listed
+   last as a one-time decision for the person.
    The rewrite asks for it to be prepared, not done.
 
 ## Depth
 
 When a Depth principle is picked and the compost plugin is installed, load `compost:deeper-ask`
-and use its four answers in step 4. Without it, answer the four questions yourself, from the
+and use its four answers in step 4. Skip its own adoption question; this skill's output replaces
+it. Without it, answer the four questions yourself, from the
 person's material where you can:
 
 > I want a deeper version of this task, not a bigger one. Before rewriting it: (1) say what a top
