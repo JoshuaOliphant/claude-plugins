@@ -2,6 +2,19 @@
 
 All notable changes to the ambition-check plugin (named `ambition` before 0.1.1). Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions are `plugin.json` versions.
 
+## [0.2.0] - 2026-12-14
+
+### Changed
+
+- Better-ask tags name the principle each paragraph applies. The paragraph that sets the target is tagged [Ambitious targets] (and [Believe the goal is possible] when it frames the target as solvable), not the kind it sits under. Paragraphs shaped only by the always-on principles take no tag, so the tags show the picks (#219).
+- The better ask says unnamed things in plain words instead of bracketed fill-ins, since brackets mark tags, and itself says to prepare the person's one-time steps and stop (#219).
+
+### Added
+
+- A "What it changes" line of 25 words or fewer before the better ask (#219).
+- Step 1 looks for known context that bears on dates, scope or who can act, such as a change freeze, and the better ask says whether it blocks the work (#219).
+- Round 3 of the eval, with a fourth ask from the first real run, made generic (#219).
+
 ## [0.1.1] - 2026-12-14
 
 ### Added
