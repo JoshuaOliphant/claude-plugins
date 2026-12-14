@@ -1,10 +1,24 @@
-# ambition (v0.1.0)
+# ambition (v0.1.1)
 
-Rewrite an ask so it aims higher and goes deeper before any work starts. The principles come from
-Felix Rieseberg's post [How to be more ambitious: A tutorial for humans with models](https://felixrieseberg.com)
-(October 2026): Altitude (aim at the outcome, not the step), Depth (work the way the best in the
+Rewrite an ask so it aims higher and goes deeper before any work starts. Say "ambition check" on a
+request or a plan, and the skill hands back a better version of it, ready to run, with what to
+measure and who judges the result besides the model.
+
+## Credit
+
+The principles come from Felix Rieseberg's post
+[How to be more ambitious: A tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)
+(13 October 2026): Altitude (aim at the outcome, not the step), Depth (work the way the best in the
 field work) and Range (bring in other fields), with a Mindset layer that shapes how targets are
-framed. The wording, structure and examples here are this plugin's own.
+framed. The post also names Speed, which this plugin leaves out. The skill's wording, structure,
+defaults and examples are this plugin's own; read the post for the ideas in his words.
+
+## Install
+
+```
+/plugin marketplace add JoshuaOliphant/claude-plugins
+/plugin install ambition@oliphant-plugins
+```
 
 ## Skill
 
@@ -19,6 +33,12 @@ framed. The wording, structure and examples here are this plugin's own.
 It rewrites the ask and stops; it never starts the work. When an ask is already ambitious, it says
 so and changes nothing.
 
+## What this plugin runs
+
+- **One skill:** Markdown instructions (`SKILL.md`) and two Markdown reference files. No code.
+- **Nothing else:** no hooks, MCP servers, scripts, network calls, telemetry or data collection.
+- **Data:** it reads only the ask you give it in the conversation, and stores and sends nothing.
+
 ## Works with compost
 
 - Depth leans on `compost:deeper-ask` when it is installed; without it, the skill asks the same
@@ -31,5 +51,10 @@ Nothing here requires compost. The skill runs anywhere skills run.
 
 ## Evals
 
-`ai_docs/experiments/ambition-check/` in this repo holds the rubric, three test asks, the
-before-and-after outputs and a blind judge's grades.
+The [eval folder](https://github.com/JoshuaOliphant/claude-plugins/tree/main/ai_docs/experiments/ambition-check)
+in this plugin's repo holds the rubric, three test asks, the before-and-after outputs and a blind
+judge's grades. The skill's rewrite won all three asks in both rounds.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
