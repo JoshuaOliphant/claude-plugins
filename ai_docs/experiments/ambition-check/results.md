@@ -1,7 +1,7 @@
 # Results
 
 Control: a fresh subagent asked to "improve this prompt", no skill. Treatment: a fresh subagent
-following `plugins/ambition/skills/ambition-check/SKILL.md`. Judge: a third fresh subagent per
+following the skill now at `plugins/ambition-check/skills/ambition-check/SKILL.md` (then under `plugins/ambition/`). Judge: a third fresh subagent per
 round, given only `rubric.md` (written before any output), `asks.md` and the two rewrites per ask
 under shuffled X/Y labels (`key-v1.txt`, `key-v2.txt`). Neither arm saw the person's files.
 

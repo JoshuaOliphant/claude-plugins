@@ -1,12 +1,12 @@
 {
-  "name": "ambition",
+  "name": "ambition-check",
   "version": "0.1.1",
   "description": "Rewrite an ask so it aims higher and goes deeper before any work starts. ambition-check restates the work as a verb, picks the one to three ambition principles that change it most (Altitude, Depth, Range, from Felix Rieseberg's \"How to be more ambitious\"), writes the better ask ready to run, and names what to measure and who judges besides the model.",
   "license": "MIT",
   "author": {
     "name": "Joshua Oliphant"
   },
-  "homepage": "https://github.com/JoshuaOliphant/claude-plugins/tree/main/plugins/ambition",
+  "homepage": "https://github.com/JoshuaOliphant/claude-plugins/tree/main/plugins/ambition-check",
   "repository": "https://github.com/JoshuaOliphant/claude-plugins",
   "keywords": [
     "prompting",

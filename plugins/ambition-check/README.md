@@ -1,4 +1,4 @@
-# ambition (v0.1.1)
+# ambition-check (v0.1.1)
 
 Rewrite an ask so it aims higher and goes deeper before any work starts. Say "ambition check" on a
 request or a plan, and the skill hands back a better version of it, ready to run, with what to
@@ -17,7 +17,7 @@ defaults and examples are this plugin's own; read the post for the ideas in his 
 
 ```
 /plugin marketplace add JoshuaOliphant/claude-plugins
-/plugin install ambition@oliphant-plugins
+/plugin install ambition-check@oliphant-plugins
 ```
 
 ## Skill
