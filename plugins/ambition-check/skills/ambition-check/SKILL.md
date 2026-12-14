@@ -44,15 +44,16 @@ Speed, the fourth kind in the post, is left out: doing the same work faster need
 
 4. **Write the better ask,** ready to paste and run. Keep the original word for word above it. The
    rewrite:
-   - tags each paragraph that applies a pick, in brackets at its end, with that principle's name
-     or a short form of it: [Goal beyond the goal], [Test assumptions against raw data]. Tag what
-     the paragraph does, not the pick it sits under. The paragraph that sets the target is tagged
-     [Ambitious targets], plus [Believe the goal is possible] when it frames the target as
-     solvable, whichever kind was picked; a pick-shaped paragraph that also sets a target carries
-     both tags. Paragraphs shaped only by the always-on principles (Outside judge, Deeper, not
-     bigger, Nouns into verbs) and the defaults take no tag, so the tags show the picks. Before
-     moving on, check each tag against that principle's Move in
-     [principles](references/principles.md);
+   - tags show the picks and the target, nothing else. Each paragraph that applies a pick ends
+     with that principle's name, or a short form of it, in brackets: [Goal beyond the goal],
+     [Test assumptions against raw data]. Tag what the paragraph does, not the kind it sits
+     under. The one exception is the paragraph that sets the target: it is tagged [Ambitious
+     targets], plus [Believe the goal is possible] when it frames the target as solvable and
+     [Permission to fail] when it says a failed attempt with a clear report is a fine result,
+     whichever kind was picked. A pick's paragraph that also sets the target carries both.
+     Paragraphs shaped only by the other always-on principles (Outside judge, Deeper, not bigger,
+     Nouns into verbs) or the defaults take no tag. Before moving on, check each pick's tag
+     against that principle's Move in [principles](references/principles.md);
    - uses brackets only for tags. Where the ask leaves something unnamed (a provider, a company),
      say it in plain words ("the managed email service", "the company") rather than a
      fill-in-the-blank;

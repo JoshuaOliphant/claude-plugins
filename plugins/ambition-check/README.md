@@ -54,7 +54,7 @@ Nothing here requires compost. The skill runs anywhere skills run.
 ## Evals
 
 The [eval folder](https://github.com/JoshuaOliphant/claude-plugins/tree/main/ai_docs/experiments/ambition-check)
-in this plugin's repo holds the rubric, three test asks, the before-and-after outputs and a blind
+in this plugin's repo holds the rubrics, four test asks, the before-and-after outputs and a blind
 judge's grades. The skill's rewrite won all three asks in the first two rounds, and the third
 round added a fourth ask and checked the tags, summary line and context.
 

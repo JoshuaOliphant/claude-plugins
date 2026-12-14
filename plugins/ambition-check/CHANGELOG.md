@@ -6,7 +6,7 @@ All notable changes to the ambition-check plugin (named `ambition` before 0.1.1)
 
 ### Changed
 
-- Better-ask tags name the principle each paragraph applies. The paragraph that sets the target is tagged [Ambitious targets] (and [Believe the goal is possible] when it frames the target as solvable), not the kind it sits under. Paragraphs shaped only by the always-on principles take no tag, so the tags show the picks (#219).
+- Better-ask tags show the picks and the target. Each pick's paragraph is tagged with the principle it applies, not the kind it sits under; the paragraph that sets the target is tagged [Ambitious targets] (plus [Believe the goal is possible] or [Permission to fail] where it frames the target that way). Paragraphs shaped only by the other always-on principles take no tag (#219).
 - The better ask says unnamed things in plain words instead of bracketed fill-ins, since brackets mark tags, and itself says to prepare the person's one-time steps and stop (#219).
 
 ### Added

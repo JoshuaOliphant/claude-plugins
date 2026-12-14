@@ -1,26 +1,26 @@
-**The work, as a verb:** Getting people planning events in three nearby cities to find a venue through the directory and send an inquiry.
+**The work, as a verb:** Getting people planning events in three nearby cities to open the directory and send a venue an inquiry.
 
 **Principles that change it most:**
-- Goal beyond the goal: aims at visits and inquiries from local event planners, not a published announcement.
-- Team of perspectives: borrows the direct-response copywriter's practice of testing several hooks with tracked links instead of writing one post.
+- Goal beyond the goal: the post exists to bring visits and inquiries, so it is aimed and measured on those, not on likes.
+- Team of perspectives: borrows a direct-response copywriter's hook testing, so the opening line is chosen by evidence.
 
 **Original ask:**
 > Write a Facebook post announcing that my local event venue directory now lists 40 venues across three nearby cities.
 
-**What it changes:** Aims at inquiries from local planners, not an announcement; drafts tested hook variants with tracked links against a measured baseline.
+**What it changes:** Aims the post at inquiries rather than an announcement, tests hooks, and measures with a tracked link.
 
 **Better ask:**
-> My local event venue directory now lists 40 venues across three nearby cities. The point of announcing it on Facebook is to get people who are planning an event in those cities to visit the directory and send an inquiry to a venue, so write for that reader and the event they're planning, not for the milestone. [Goal beyond the goal]
+> Write a Facebook post for my local event venue directory, which now lists 40 venues across three nearby cities. The point isn't the milestone; it's getting people planning a wedding, party or meeting in those cities to open the directory and send an inquiry. Lead with what the reader gets, such as comparing venues in one place, and make the count the proof, not the headline. End with one clear step and a tracked link to the directory. [Goal beyond the goal]
 >
-> Work the way a direct-response copywriter does: write three versions of the post, each with a different hook (the planner's problem, a specific standout venue, the breadth of choice across the three cities), each pointing to the directory with its own tracked link so the results can be compared. Recommend which to post first and which local groups or pages are the right place for the others, following each group's rules on promotion. [Team of perspectives]
+> Work the hook the way a direct-response copywriter does: write five opening lines aimed at different planners, show them to three or four people who plan local events, and keep the one they'd click. Give me the post with the winning hook and one runner-up. [Team of perspectives]
 >
-> Target: first count the directory visits and inquiries that came from Facebook over the last 30 days, then aim for twice that in the 7 days after posting. That is reachable for a local audience that has a real need; if the first version underperforms, the tracked links show which hook to post next. [Ambitious targets] [Believe the goal is possible]
+> First count the directory visits and inquiries that came from Facebook last month. The target is twice that number in the week after the post goes up, measured through the tracked link. That's reachable for a post aimed at people already searching for a venue, so aim for it. [Ambitious targets] [Believe the goal is possible]
 >
-> Give me the three drafts, the tracked links, and the baseline numbers.
+> Write it and stop; don't publish, boost or tag anyone.
 
-**Measure:** Clicks on each tracked link and inquiries sent through the directory in the 7 days after posting, against the 30-day baseline.
-**Judge:** The site's analytics and inquiry records, plus two or three local event planners who read the drafts cold and say which one they'd click.
+**Measure:** Directory visits and inquiries from the tracked link in the first week, against last month's Facebook count.
+**Judge:** The site's analytics and inquiry records, plus the handful of local planners who pick the hook.
 
 **Your call (one-time):**
-- Publish the post on the directory's page and in any local groups.
-- Spend money on boosting a post, if you choose to.
+- Publishing the post.
+- Spending money to boost it, if you choose to.

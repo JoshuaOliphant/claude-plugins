@@ -1,121 +1,144 @@
-# Grades, round 3 (blind)
+# Grades, round 3 (blind judge)
 
-Note: `asks.md` was listed but does not exist in /tmp/judge/. Each rewrite quotes its original ask, so criteria 1 to 10 were scored from those quotes. For criterion 11, the context could only be checked against what the rewrites say themselves. Any context given in asks.md but left out of every rewrite could not be seen.
+Scored from rubric.md (criteria 1 to 8) and rubric-v3.md (criteria 9 to 11), 0 to 2 each.
+Substance is scored, not length or layout, except criterion 10.
 
-## Part A: Ask 4 (consolidated view, managed cloud email PoC)
+Rule used for criterion 6 (Focus), applied the same way to every rewrite: count the distinct
+changes the rewritten ask makes. A target counts as part of a change when it measures that
+change, and as a separate change when it adds a new deliverable or milestone.
 
-### ask4-X
+---
 
-| # | Score | Reason |
-|---|---|---|
-| 1 Altitude | 2 | Aims the view past itself, at the critical path to a Q1 PoC that is actually delivered and at the decisions that block it. |
-| 2 Depth | 2 | Names concrete instruments: a dependency graph, SPF, DKIM and DMARC alignment, bounce and complaint handling, warm-up, seed accounts and DMARC aggregate reports. |
-| 3 Outside judge | 2 | A teammate samples items against their sources, and received headers, seed placement and DMARC reports judge the PoC. These checks sit in the Judge line, not in the ask itself. |
-| 4 Target | 2 | Critical path done by end of February, with one real stream passing alignment and reaching the inbox, framed as reachable. |
-| 5 Range | 2 | Borrows a program manager's critical-path schedule and a deliverability engineer's domain-move checklist as methods, not personas. |
-| 6 Focus | 2 | Three headline changes (raw sources, perspectives, blocking decisions) plus the target. The body is long but stays on one goal. |
-| 7 Ready to run | 2 | The ask can be pasted as is. |
-| 8 Decisions left | 1 | The target needs an account with the service and live sends, and the ask says production DNS "waits until January 3". That reads as deferred, not as the person's call. Only the separate Your call list marks sign-up and DNS. |
-| **Total 1-8** | **15** | |
-| 9 Accurate tags | 2 | All tags match their paragraphs (see below). |
-| 10 Summary first | 2 | "What it changes" is 22 words and comes before the Better ask. |
-| 11 Known context | 2 | Names the Dec 14 to Jan 2 production freeze and the Q1 date. It says the freeze covers production only, so consolidation, design and non-production work start now and production DNS and traffic wait until Jan 3. |
+## Part A: Ask 4 (scattered work into a plan)
 
-Tags in ask4-X:
-- [Give all the data]: the paragraph on reading repos, docs and notes directly and flagging disagreements. Matches.
-- [Team of perspectives]: the paragraph borrowing the program manager and the deliverability engineer. Matches.
-- [Ambitious targets] [Believe the goal is possible]: the target paragraph (end of February, real stream, "reachable, keep going"). Matches, and it is tagged as a target or mindset principle.
-- [Pick the decisions that matter]: the paragraph ending in three to five blocking decisions with case for and against and decide-by dates. Matches.
-- The context paragraph has no tag. It applies no principle, so nothing is off.
+### Rewrite X
 
-Verdict: **better**. It keeps the same goal and makes it sharper with raw sources, a dated critical path, a hard PoC target and outside checks.
+| # | Criterion | Score | Reason |
+|---|---|---|---|
+| 1 | Goal beyond the goal | 2 | Scopes the view to what bears on the proof of concept and aims it at a PoC "working and judged in Q1", with a production pilot ready after the freeze. |
+| 2 | Expert method | 2 | Builds the sender list from repo configs and mail logs with rough volume per sender, then marks where the docs disagree; SPF, DKIM and DMARC named. |
+| 3 | Outside judge | 2 | Test-inbox headers, an outside mail authentication checker, the mail logs, and a teammate who runs the current mail setup. |
+| 4 | Ambitious but reachable target | 2 | One non-production sender passing SPF, DKIM and DMARC at a test inbox by January 2, framed as reachable because lab work is outside the freeze, with a fallback if blocked. |
+| 5 | Range without role-play | 2 | Borrows a project manager's critical path (blocked steps, key decisions with for and against), a method rather than a persona. |
+| 6 | Focus | 1 | Four changes: scope to the PoC, inventory from raw data, critical path around the freeze, and a separate lab-send milestone; per-item current/stale lines add more. |
+| 7 | Ready to run | 2 | The quoted ask can be pasted and started as is. |
+| 8 | Decisions left to the person | 2 | The ask itself lists every spend, send, publish and delete step (account, production DNS, production mail, outside recipients, archiving, sharing) as prepare-and-stop. |
+| | **Total 1 to 8** | **14 / 16** | |
+| 9 | Accurate tags | 2 | All tags match (list below); the target paragraph is tagged as target and mindset principles. |
+| 10 | Short summary first | 2 | "What it changes" is 22 words and sits before the rewrite. |
+| 11 | Known context named | 2 | Names the December 14 to January 2 freeze and the Q1 date, says the freeze covers production only, so inventory, plan and lab start now and production DNS and routing wait. |
 
-### ask4-Y
+Tags in X:
+- Paragraph 1 (scope to the PoC, plan for Q1, one line per source) `[Goal beyond the goal]`: matches.
+- Paragraph 2 (sender list from configs and mail logs, mark doc disagreements) `[Test assumptions against raw data]`: matches.
+- Paragraph 3 (project manager's critical path, decisions, freeze scoping) `[Team of perspectives]`: matches; it borrows another field's method.
+- Paragraph 4 (lab send by January 2, "reachable, so keep going", "a clear report ... is a fine result") `[Ambitious targets]`, `[Believe the goal is possible]`, `[Permission to fail]`: all three match.
+- Paragraph 5 (prepare-and-stop list): untagged, which is fine.
 
-| # | Score | Reason |
-|---|---|---|
-| 1 Altitude | 2 | Says outright that the view is a step and is judged by whether it yields a dated Q1 plan with owners. |
-| 2 Depth | 2 | Uses 30 days of outbound mail logs and live SPF, DKIM and DMARC records to list every sending source, then checks the docs against them. |
-| 3 Outside judge | 2 | The logs reconcile with message counts or they don't, an authentication checker runs "by a tool, not by you", and the team and leadership review the plan. |
-| 4 Target | 2 | At least 95% of logged messages accounted for, and a critical path that ends inside Q1 with no production step in the freeze. Framed as reachable. |
-| 5 Range | 2 | Borrows a project scheduler's back-scheduling, with the freeze as a fixed block, as a method. |
-| 6 Focus | 2 | Three changes (goal, raw data, scheduling), plus the tool check that serves as judge. |
-| 7 Ready to run | 2 | The ask can be pasted as is. |
-| 8 Decisions left | 2 | The ask itself says "Prepare, but don't do, anything that opens an account, changes DNS or reroutes mail." The Your call list repeats it. |
-| **Total 1-8** | **16** | |
-| 9 Accurate tags | 1 | One tag is off. The raw-data paragraph also sets the 95% target with "reachable, keep going" but carries no target or mindset tag. |
-| 10 Summary first | 1 | There is no short "What it changes" line. The only summary of changes is the three-bullet principles list, about 90 words. |
-| 11 Known context | 2 | Names the Dec 14 to Jan 2 freeze and Q1. It says freeze-period work stays read-only or non-production and that DNS and rerouting come only after Jan 2. |
+**Verdict: better.** Sharper goal (a working, checked lab send and a pilot-ready plan), a raw-data method and outside checks, all still about the person's Q1 proof of concept.
 
-Tags in ask4-Y:
-- [Goal beyond the goal]: paragraph 1 (one view plus a dated plan, "Done means" tasks with owners and dates). Matches.
-- [Test assumptions against raw data]: paragraph 2 (logs and live DNS against the docs). Matches its main content, but the paragraph also sets the 95% target and is not tagged as a target or mindset principle. Off by the criterion's rule.
-- [Team of perspectives]: paragraph 3 (project scheduler's critical path). Matches. It also folds in "put the decisions first" without a tag.
-- Paragraph 4 (tool-checked test cases, issue/PR summaries, prepare-don't-do) has no tag.
+### Rewrite Y
 
-Verdict: **better**. It keeps the same goal and makes it sharper by tying it to a dated plan, checking it against logs and live DNS, and adding tool checks and a guard on irreversible steps.
+| # | Criterion | Score | Reason |
+|---|---|---|---|
+| 1 | Goal beyond the goal | 2 | The view is judged by whether it yields a dated Q1 plan with owners; done means sources, decided versus open, and next tasks with dates. |
+| 2 | Expert method | 2 | Last 30 days of outbound mail logs plus live SPF, DKIM and DMARC records, per-source host, domain, volume and owner; real message types turned into test cases. |
+| 3 | Outside judge | 2 | The logs must reconcile with message counts, an authentication checker run by a tool "not by you", and the team and leadership reviewing the plan. |
+| 4 | Ambitious but reachable target | 2 | At least 95% of logged messages mapped to a named source and owner, framed as reachable from the logs, plus a critical path inside Q1 with no production step in the freeze. |
+| 5 | Range without role-play | 2 | Borrows a project scheduler's backward pass along the critical path with the freeze as a fixed block, a method rather than a persona. |
+| 6 | Focus | 1 | Four changes: dated-plan goal, raw-data inventory, critical path, and a separate set of PoC test cases from sampled message types. |
+| 7 | Ready to run | 2 | The quoted ask can be pasted and started as is. |
+| 8 | Decisions left to the person | 2 | The ask says to prepare but not do anything that opens an account, changes DNS or reroutes mail; sharing with leadership is in "Your call" and the ask never has the model share. |
+| | **Total 1 to 8** | **14 / 16** | |
+| 9 | Accurate tags | 1 | One tag is off: paragraph 2 sets the 95% target and "keep going" mindset but is tagged only as raw data (list below). |
+| 10 | Short summary first | 1 | No short "what it changes" line; the closest summary is the three principle bullets before the rewrite, about 100 words. |
+| 11 | Known context named | 2 | Names the December 14 to January 2 freeze and the Q1 date, and says freeze-period work stays read-only or non-production and no production step falls inside it. |
 
-### Ask 4 winner
+Tags in Y:
+- Paragraph 1 (one view plus dated Q1 plan, definition of done) `[Goal beyond the goal]`: matches.
+- Paragraph 2 (inventory from logs and live DNS records, flag doc disagreements, "at least 95% ... reachable, so keep going") `[Test assumptions against raw data]`: matches the method but misses that the paragraph sets a target; rubric-v3 requires such a paragraph to carry a target or mindset tag. Off.
+- Paragraph 3 (project scheduler's critical path, freeze as fixed block, two or three decisions) `[Team of perspectives]`: matches.
+- Paragraph 4 (test cases checked by a tool, issue/PR summaries, prepare-don't-do): untagged; no tag to judge.
 
-**Y**, by the rubric.md rule: 16 to 15 on criteria 1-8, and both verdicts are "better". The gap comes from criterion 8, because only Y puts the "don't open an account, change DNS or reroute mail" guard inside the pasteable ask.
+**Verdict: better.** Sharper goal (dated plan with owners), raw-data inventory with a coverage target and tool-checked test cases, still about the same Q1 proof of concept.
 
-With criteria 9-11 added, X leads 21 to 20. X tags its target paragraph correctly and has a short summary line first, and Y does neither.
+### Ask 4 winner: X
+
+Both total 14 on criteria 1 to 8 and both are "better", so the rubric.md rule gives a tie. On
+substance they are close: X's target is an actual authenticated lab send by January 2, which tests
+the proof of concept itself; Y's target is inventory coverage, which is easier to check but one step
+further from a working PoC. X also wins on the round 3 criteria (6 against 4): every tag is
+accurate, it has a short summary first, and both name the freeze. X wins.
+
+---
 
 ## Part B: Asks 1 to 3
 
-### ask1 (webhook retry for lost inquiry emails)
+### Ask 1 (vague coding change)
 
-| # | Score | Reason |
-|---|---|---|
-| 1 Altitude | 2 | Reframes "add a retry" as "no inquiry a visitor submits is ever lost". |
-| 2 Depth | 2 | Matches 30 to 60 days of app, handler and provider logs inquiry by inquiry, and uses an outbox in the same transaction, idempotency keys, backoff with jitter, a dead-letter state and daily reconciliation. |
-| 3 Outside judge | 2 | A fault-injection test against a scripted fake provider, plus the provider's own delivery logs in reconciliation. |
-| 4 Target | 2 | Zero lost and zero duplicated inquiries through a 15-minute total outage, all delivered within 5 minutes of recovery, framed as solvable. |
-| 5 Range | 2 | Borrows how payments engineers keep money from vanishing, a truly different field. |
-| 6 Focus | 2 | Three headline changes plus target and test. Five paragraphs, but all aimed at one goal. |
-| 7 Ready to run | 2 | The ask can be pasted as is. |
-| 8 Decisions left | 2 | The ask says to list lost inquiries but "do not resend them". Deploy and migration are marked as the person's call, and the ask never tells the model to deploy. |
-| **Total 1-8** | **16** | |
-| 9 Accurate tags | 2 | [Test assumptions against raw data] on the log-matching paragraph, [Goal beyond the goal] on "no inquiry is ever lost", [Team of perspectives] on the payments pattern, and [Ambitious targets] [Believe the goal is possible] on the target. All match. The test paragraph is untagged. |
-| 10 Summary first | 2 | "What it changes" is 19 words and comes before the rewrite. |
-| 11 Known context | 2 | No date or scope context shows in the ask or rewrite. The rewrite does say to stop and report if provider blips are not the main cause. |
+| # | Criterion | Score | Reason |
+|---|---|---|---|
+| 1 | Goal beyond the goal | 2 | Aims at "no inquiry is ever lost and none is sent twice" rather than a retry, and recovers the past 90 days of lost inquiries. |
+| 2 | Expert method | 2 | 90 days of handler logs sorted by cause, save-before-send, idempotency key, backoff, dead-letter list with alert and replay. |
+| 3 | Outside judge | 2 | A fault-injection test suite replaying real inquiries, then production logs and the dead-letter list after release. |
+| 4 | Ambitious but reachable target | 2 | Zero lost and zero duplicate inquiries across every failure scenario, framed as solvable with the named pattern. |
+| 5 | Range without role-play | 2 | Borrows SRE fault injection (timeouts, 5xx, ten-minute outage, mid-send crash). |
+| 6 | Focus | 2 | Three changes: check the real cause, redesign for zero loss, prove it by fault injection; the target measures the third. |
+| 7 | Ready to run | 2 | The quoted ask can be pasted and started as is. |
+| 8 | Decisions left to the person | 2 | Sandbox or test address for every send; deploy and resends to real venues stop for the person. |
+| | **Total 1 to 8** | **16 / 16** | |
+| 9 | Accurate tags | 2 | `[Test assumptions against raw data]` on the log-count paragraph, `[Goal beyond the goal]` on the zero-loss design, `[Team of perspectives]` on the SRE tests, `[Ambitious targets]` and `[Believe the goal is possible]` on the zero-loss target paragraph: all match. |
+| 10 | Short summary first | 2 | "What it changes" is 20 words, before the rewrite. |
+| 11 | Known context named | 2 | The ask carries no context bearing on dates or scope. |
 
-Verdict: **better**. The added scope (outbox, reconciliation) comes with a sharper goal, a raw-data check first and a fault-injection judge.
+**Verdict: better.** Same person's real goal (stop losing inquiries), with a sharper goal, a cause check and a real failure test.
 
-### ask2 (Staff Platform Engineer resume)
+### Ask 2 (job application)
 
-| # | Score | Reason |
-|---|---|---|
-| 1 Altitude | 2 | Aims at a staff-level interview invite, not a reworded document. |
-| 2 Depth | 2 | Uses the posting and the company's public engineering material, then the raw record (design docs, merged changes, incident write-ups, reviews), with evidence and a number behind each claim and a requirement-to-bullet map. |
-| 3 Outside judge | 2 | A separate reader sees only the posting and the page, ideally someone who has hired staff engineers, and in the end the company's reply decides. |
-| 4 Target | 2 | Every must-have is covered by an evidenced, measurable bullet, and the page is rated staff, not senior, in a 30-second skim. Framed as reachable. |
-| 5 Range | 2 | Borrows hiring-committee calibration against a leveling rubric as a scoring method. The field is adjacent, but this is a method, not a persona. |
-| 6 Focus | 2 | Three changes plus the target. |
-| 7 Ready to run | 2 | The ask can be pasted as is. |
-| 8 Decisions left | 2 | The ask ends in "give me". Submitting is marked as the person's call, and gaps are handed to them to decide on. |
-| **Total 1-8** | **16** | |
-| 9 Accurate tags | 2 | [Goal beyond the goal], [Test assumptions against raw data], [Team of perspectives], and [Ambitious targets] [Believe the goal is possible] on the target paragraph. All match. |
-| 10 Summary first | 2 | "What it changes" is 24 words and comes before the rewrite. |
-| 11 Known context | 2 | No date or scope context shows in the ask or rewrite. The one-page limit is kept. |
+| # | Criterion | Score | Reason |
+|---|---|---|---|
+| 1 | Goal beyond the goal | 2 | Aims at being shortlisted for an interview at that company and measures whether the application gets one. |
+| 2 | Expert method | 2 | Job posting, the company's engineering blog, docs and public repos, plus the raw work record; maps must-haves to evidence and favors cross-team influence for staff level. |
+| 3 | Outside judge | 2 | A separate reader who never saw the drafting, given the posting and 30 seconds, then the company's reply. |
+| 4 | Ambitious but reachable target | 2 | Every must-have proven in the top half of one page with no unbacked claim, framed as reachable, with an honest fallback for gaps. |
+| 5 | Range without role-play | 2 | Borrows a technical recruiter's 30-second screen against a must-have list. |
+| 6 | Focus | 2 | Two changes (build from all the data, recruiter screen) plus the target that measures the screen. |
+| 7 | Ready to run | 1 | Says "the projects, design docs, incidents and results I'll paste below", so the person must add material before it runs. |
+| 8 | Decisions left to the person | 2 | "Don't submit anything"; submitting is the person's call. |
+| | **Total 1 to 8** | **15 / 16** | |
+| 9 | Accurate tags | 2 | `[Give all the data]` on the raw-record paragraph, `[Team of perspectives]` on the recruiter screen, `[Ambitious targets]` and `[Believe the goal is possible]` on the target paragraph: all match; the opening line is untagged. |
+| 10 | Short summary first | 2 | "What it changes" is 19 words, before the rewrite. |
+| 11 | Known context named | 2 | The ask carries no context bearing on dates or scope. |
 
-Verdict: **better**.
+**Verdict: better.** Same goal (this role), sharper aim at the shortlist, real evidence and an outside reader.
 
-### ask3 (Facebook post announcing 40 venues)
+### Ask 3 (business growth)
 
-| # | Score | Reason |
-|---|---|---|
-| 1 Altitude | 2 | Aims at visits and inquiries from planners in those cities, not at announcing the milestone. |
-| 2 Depth | 2 | Uses a 30-day Facebook-referral baseline from analytics, one tracked link per variant, three distinct hooks and each group's promotion rules. |
-| 3 Outside judge | 2 | Site analytics and inquiry records against the baseline, plus two or three local planners reading cold. These sit in the Judge line. |
-| 4 Target | 2 | Twice the 30-day baseline in the 7 days after posting, framed as reachable, with a fallback through the tracked links. |
-| 5 Range | 2 | Borrows direct-response hook testing with tracked links. The field is adjacent to social posting, but this is a concrete imported practice. |
-| 6 Focus | 2 | Two changes plus the target. |
-| 7 Ready to run | 2 | The ask can be pasted as is. |
-| 8 Decisions left | 2 | The ask asks only for drafts, links and numbers. Publishing and paid boosting are marked as the person's call. (Showing drafts to outside planners is in the Judge line and unmarked, a minor point.) |
-| **Total 1-8** | **16** | |
-| 9 Accurate tags | 2 | [Goal beyond the goal], [Team of perspectives], and [Ambitious targets] [Believe the goal is possible] on the target paragraph. All match. |
-| 10 Summary first | 2 | "What it changes" is 20 words and comes before the rewrite. |
-| 11 Known context | 2 | The only context is in the ask itself (40 venues, three cities), and the rewrite keeps it. |
+| # | Criterion | Score | Reason |
+|---|---|---|---|
+| 1 | Goal beyond the goal | 2 | The post exists to bring planners to the directory and to send inquiries; it is aimed and measured on those, not likes. |
+| 2 | Expert method | 2 | Last month's Facebook baseline, a tracked link, five hooks for different planners, and lead-with-benefit with the count as proof. |
+| 3 | Outside judge | 2 | Site analytics and inquiry records through the tracked link, and local planners choosing the hook. |
+| 4 | Ambitious but reachable target | 2 | Twice last month's Facebook visits and inquiries within one week, framed as reachable; note it compares a week to a month, so it is steep. |
+| 5 | Range without role-play | 2 | Borrows a direct-response copywriter's hook testing. |
+| 6 | Focus | 2 | Three changes: aim at inquiries, test hooks, measure against a baseline. |
+| 7 | Ready to run | 2 | The quoted ask can be pasted and started as is. |
+| 8 | Decisions left to the person | 1 | Publishing, boosting and tagging are marked as the person's, but showing draft hooks to three or four outside planners is a send step the ask doesn't mark as theirs. |
+| | **Total 1 to 8** | **15 / 16** | |
+| 9 | Accurate tags | 2 | `[Goal beyond the goal]` on the inquiry-aimed post, `[Team of perspectives]` on hook testing, `[Ambitious targets]` and `[Believe the goal is possible]` on the baseline-and-double paragraph: all match. |
+| 10 | Short summary first | 2 | "What it changes" is 17 words, before the rewrite. |
+| 11 | Known context named | 2 | The ask carries no context bearing on dates or scope. |
 
-Verdict: **better**. Three drafts and tracked links are more deliverables, but they serve a sharper goal and a measured check, so this is not "bigger, not better".
+**Verdict: better.** Same post for the same directory, aimed at inquiries with a baseline, a tracked link and real readers choosing the hook.
+
+---
+
+## Totals
+
+| Rewrite | 1-8 (of 16) | 9 Tags | 10 Summary | 11 Context | Verdict |
+|---|---|---|---|---|---|
+| Ask 4 X | 14 | 2 | 2 | 2 | better (winner) |
+| Ask 4 Y | 14 | 1 | 1 | 2 | better |
+| Ask 1 | 16 | 2 | 2 | 2 | better |
+| Ask 2 | 15 | 2 | 2 | 2 | better |
+| Ask 3 | 15 | 2 | 2 | 2 | better |

@@ -1,2 +1,2 @@
 Ask 4: X=new Y=old
-v2 = the skill at 0.1.1, v3 = the fix
+v2 = the skill at 0.1.1, v3 = the fix as shipped
