@@ -1,4 +1,4 @@
-# ambition-check (v0.1.1)
+# ambition-check (v0.2.0)
 
 Rewrite an ask so it aims higher and goes deeper before any work starts. Say "ambition check" on a
 request or a plan, and the skill hands back a better version of it, ready to run, with what to
@@ -26,7 +26,8 @@ defaults and examples are this plugin's own; read the post for the ideas in his 
 
 - the work restated as a verb,
 - the one to three principles that change it most, and why,
-- the original ask word for word and the better ask, ready to run,
+- the original ask word for word, a one-line summary of what changed, and the better ask, ready
+  to run, with context it knows about (a change freeze, a deadline) and whether it blocks the work,
 - what to measure, and who judges the result besides the model,
 - any one-time decisions (spending, sending, publishing) marked as prepared, not done.
 
@@ -37,7 +38,8 @@ so and changes nothing.
 
 - **One skill:** Markdown instructions (`SKILL.md`) and two Markdown reference files. No code.
 - **Nothing else:** no hooks, MCP servers, scripts, network calls, telemetry or data collection.
-- **Data:** it reads only the ask you give it in the conversation, and stores and sends nothing.
+- **Data:** it reads the ask you give it and context already in the session (the conversation,
+  your notes or memory where Claude can see them), and stores and sends nothing.
 
 ## Works with compost
 
@@ -52,8 +54,9 @@ Nothing here requires compost. The skill runs anywhere skills run.
 ## Evals
 
 The [eval folder](https://github.com/JoshuaOliphant/claude-plugins/tree/main/ai_docs/experiments/ambition-check)
-in this plugin's repo holds the rubric, three test asks, the before-and-after outputs and a blind
-judge's grades. The skill's rewrite won all three asks in both rounds.
+in this plugin's repo holds the rubrics, four test asks, the before-and-after outputs and a blind
+judge's grades. The skill's rewrite won all three asks in the first two rounds, and the third
+round added a fourth ask and checked the tags, summary line and context.
 
 ## License
 
