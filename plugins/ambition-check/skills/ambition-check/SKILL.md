@@ -19,6 +19,10 @@ Speed, the fourth kind in the post, is left out: doing the same work faster need
    minutes". Read the person's own files, data or code first when they are within reach; the
    rawest material often changes what the ask is for.
 
+   Then look for known context that bears on dates, scope or who can act: a change freeze, a
+   deadline, a budget, someone away. Look where it already is, in memory, the person's notes and
+   this conversation; never invent it. Keep what you find for step 4.
+
 2. **Pick one to three principles** from [principles](references/principles.md), the ones that
    would change the outcome most for this ask. Never more than three: a list of every principle is
    a lecture, not a better ask. For each, one line on what it changes here. Signs to look for:
@@ -40,13 +44,31 @@ Speed, the fourth kind in the post, is left out: doing the same work faster need
 
 4. **Write the better ask,** ready to paste and run. Keep the original word for word above it. The
    rewrite:
-   - names the principles it uses, in brackets at the end of the paragraph each one shaped;
+   - tags show the picks and the target, nothing else. Each paragraph that applies a pick ends
+     with that principle's name, or a short form of it, in brackets: [Goal beyond the goal],
+     [Test assumptions against raw data]. Tag what the paragraph does, not the kind it sits
+     under. The one exception is the paragraph that sets the target: it is tagged [Ambitious
+     targets], plus [Believe the goal is possible] when it frames the target as solvable and
+     [Permission to fail] when it says a failed attempt with a clear report is a fine result,
+     whichever kind was picked. A pick's paragraph that also sets the target carries both.
+     Paragraphs shaped only by the other always-on principles (Outside judge, Deeper, not bigger,
+     Nouns into verbs) or the defaults take no tag. Before moving on, check each pick's tag
+     against that principle's Move in [principles](references/principles.md);
+   - uses brackets only for tags. Where the ask leaves something unnamed (a provider, a company),
+     say it in plain words ("the managed email service", "the company") rather than a
+     fill-in-the-blank;
+   - names the known context from step 1 in one sentence where it bears on the work, and says
+     whether it blocks it ("the freeze covers production only, so the lab work starts now");
    - stays about the same person's real goal. Altitude may move the goal up a level; nothing may
      add features or deliverables that don't serve that goal (deeper, not bigger);
    - sets a specific hard target, framed as reachable ("this is solvable, keep going"), not "do
      your best". With no known baseline, make the target relative to one the work measures first
      ("count last month's inquiries, then aim for twice that");
    - asks for what practitioners of another field do, never for writing in their voice.
+
+   Then write one line, 25 words or fewer, on what the rewrite changes, in plain words, so the
+   person can accept it before reading it ("Aims at the first message sent, not a status view;
+   builds from raw sources; plans by critical path").
 
 5. **Say what to measure and who judges.** One or two measures that show the outcome, and a judge
    that is not the model doing the work: a test suite, real data, a tool it can run, a reader, a
@@ -55,7 +77,8 @@ Speed, the fourth kind in the post, is left out: doing the same work faster need
 6. **Mark the person's decisions.** Any step in the better ask that spends money, sends or
    publishes something, changes production (a deploy, a migration), or can't be undone is listed
    last as a one-time decision for the person.
-   The rewrite asks for it to be prepared, not done.
+   The better ask itself says to prepare such steps and stop before doing them, since it gets
+   pasted without this list.
 
 ## Depth
 
@@ -80,6 +103,8 @@ person's material where you can:
 
 **Original ask:**
 > <word for word>
+
+**What it changes:** <one line, 25 words or fewer>
 
 **Better ask:**
 > <the rewrite, ready to paste, principles in brackets>

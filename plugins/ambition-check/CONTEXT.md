@@ -1,4 +1,4 @@
-# ambition glossary
+# ambition-check glossary
 
 | Term | Meaning |
 |---|---|

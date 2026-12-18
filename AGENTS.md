@@ -19,7 +19,7 @@ claude-plugins/
 │   ├── observability-harness/      # Local Docker-free OTLP stack (OTel → Vector → JSONL/Victoria*)
 │   ├── understand/                 # Explain-back learning loop (graded recall → Mochi cards)
 │   ├── learn-harness/              # Per-subject learning harness (Lesson / Practice / Field, graph + ledger)
-│   ├── ambition/                   # Ambition check: rewrite an ask with Altitude / Depth / Range principles
+│   ├── ambition-check/             # Ambition check: rewrite an ask with Altitude / Depth / Range principles
 │   └── superfan/                   # Scheduled per-component telemetry watchers (headless Claude + launchd)
 ├── scripts/
 │   ├── cloud-setup.sh                 # Cloud environment setup: installs bubblewrap + socat (Bash sandbox), compost + typesafe plugins
@@ -49,7 +49,7 @@ Each plugin owns its version in `plugins/{name}/.claude-plugin/plugin.json` (the
 | **observability-harness** | Local Docker-free OTLP stack (OTel → Vector → JSONL/Victoria*) + instrumentation | setup skill with scan-and-propose, `observability-query` skill, `status.sh --json` detection contract, scripted `verify.sh` |
 | **understand** | Process information for real understanding (antidote to the illusion of clarity) | `explain-back` skill: graded recall, struggle-then-teach per gap, Mochi-card output, resumable session record |
 | **learn-harness** | Per-subject learning harness adapted from learnharness | `learn-setup` bootstraps a learn root and records; `learn-session` runs Lesson, Practice and Field sessions under `references/doctrine.md`; no scripts |
-| **ambition** | Rewrite an ask to aim higher and go deeper before work starts | `ambition-check` skill; `references/principles.md` (sixteen principles) and `references/defaults.md`; calls `compost:deeper-ask` for Depth when installed; no scripts |
+| **ambition-check** | Rewrite an ask to aim higher and go deeper before work starts | `ambition-check` skill; `references/principles.md` (sixteen principles) and `references/defaults.md`; calls `compost:deeper-ask` for Depth when installed; no scripts |
 | **superfan** | One headless Claude per component watching telemetry through read-only MCP tools | `setup` + `triage` skills, `scripts/superfan.py` (run loop, ledger, launchd, notifiers), `scripts/watch_prompt.md` |
 | **compost** | One SDLC workflow; lives in [JoshuaOliphant/compost](https://github.com/JoshuaOliphant/compost) | Listed here through a `git-subdir` source, so `compost@oliphant-plugins` installs it from that repo; versioned and changelogged there |
 
