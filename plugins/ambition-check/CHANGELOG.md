@@ -6,14 +6,14 @@ All notable changes to the ambition-check plugin (named `ambition` before 0.1.1)
 
 ### Changed
 
-- Better-ask tags show the picks and the target. Each pick's paragraph is tagged with the principle it applies, not the kind it sits under; the paragraph that sets the target is tagged [Ambitious targets] (plus [Believe the goal is possible] or [Permission to fail] where it frames the target that way). Paragraphs shaped only by the other always-on principles take no tag (#219).
-- The better ask says unnamed things in plain words instead of bracketed fill-ins, since brackets mark tags, and itself says to prepare the person's one-time steps and stop (#219).
+- Better-ask tags show the picks and the target. Each pick's paragraph is tagged with the principle it applies, not the kind it sits under; the paragraph that sets the target is tagged [Ambitious targets] (plus [Believe the goal is possible] or [Permission to fail] where it frames the target that way). Paragraphs shaped only by the other always-on principles take no tag (#218).
+- The better ask says unnamed things in plain words instead of bracketed fill-ins, since brackets mark tags, and itself says to prepare the person's one-time steps and stop (#218).
 
 ### Added
 
-- A "What it changes" line of 25 words or fewer before the better ask (#219).
-- Step 1 looks for known context that bears on dates, scope or who can act, such as a change freeze, and the better ask says whether it blocks the work (#219).
-- Round 3 of the eval, with a fourth ask from the first real run, made generic (#219).
+- A "What it changes" line of 25 words or fewer before the better ask (#218).
+- Step 1 looks for known context that bears on dates, scope or who can act, such as a change freeze, and the better ask says whether it blocks the work (#218).
+- Round 3 of the eval, with a fourth ask from the first real run, made generic (#218).
 
 ## [0.1.1] - 2026-12-14
 
