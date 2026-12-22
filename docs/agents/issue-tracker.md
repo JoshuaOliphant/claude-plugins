@@ -75,8 +75,8 @@ Used by `compost:finish`. `{owner}/{repo}` fills in as above; `<n>` is the pull 
 | Decision | `decision` | A decision sub-issue of a map |
 | Batch | `batch` | The parent of one `compost:sift` pass's small findings |
 
-All six exist on the OLI team. Create a missing label with `save_issue_label`. The `batch` label is created by `compost:sift` the first time it opens a
-batch. Linear's own `Bug`, `Feature` and `Improvement` labels are free for
+All six exist on the OLI team, as does this repo's `repo:` label.
+Linear's own `Bug`, `Feature` and `Improvement` labels are free for
 the user's triage; compost never reads them.
 
 ## Records
