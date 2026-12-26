@@ -87,7 +87,7 @@ It uses HTTP Basic Auth (API key as username), a custom `MochiAPIError`, automat
 
 ### Model IDs
 
-Use the current family in examples and generated code: `claude-opus-5-5`, `claude-sonnet-5-5`, `claude-haiku-5-5`, and `claude-fable-5-1` for the most demanding reasoning. Subagent frontmatter uses the aliases `opus` / `sonnet` / `haiku` / `fable`.
+Use the current family in examples and generated code: `claude-opus-5-5`, `claude-sonnet-5-5`, `claude-haiku-5-5`, and `claude-fable-5-2` for the most demanding reasoning. Subagent frontmatter uses the aliases `opus` / `sonnet` / `haiku` / `fable`.
 
 ## Development Commands
 
@@ -161,7 +161,8 @@ When developing or modifying plugins:
 
 ### Issue tracker
 
-GitHub issues via `gh`; specs are parent issues labelled `spec`, slices are sub-issues. See
+Linear issues (team `OLI`, project `Claude plugins`, label `repo:claude-plugins`); specs are parent
+issues labelled `spec`, slices are sub-issues. Pull requests stay on GitHub. See
 `docs/agents/issue-tracker.md`.
 
 ### Domain docs
