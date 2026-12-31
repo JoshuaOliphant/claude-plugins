@@ -59,13 +59,13 @@ plan a minimal path, and teach one checked reasoning step at a time; Practice se
 retrieval with a hint ladder; Field sessions grade an artifact you produce against a rubric
 committed before you start. See [plugins/learn-harness](plugins/learn-harness/README.md).
 
-#### ambition
+#### ambition-check
 
 Rewrite an ask so it aims higher and goes deeper before any work starts. Say "ambition check" on
 an ask or a plan: `ambition-check` restates the work as a verb, picks the one to three principles
 from Felix Rieseberg's "How to be more ambitious" that change it most, writes the better ask ready
 to run, and names what to measure and who judges besides the model. See
-[plugins/ambition](plugins/ambition/README.md).
+[plugins/ambition-check](plugins/ambition-check/README.md).
 
 ### Software development
 
